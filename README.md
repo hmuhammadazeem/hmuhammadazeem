@@ -1,9 +1,7 @@
 ### Hi there 👋
 
-- 🔭Transitioning into an Indie Hacker
-- 💬 Ask me about Backend and Systems 
 - 📫 How to reach me: muhammadazeem.com
-- 🚀 building sutff @github.com/sidrah-labs
+- 🚀 figuring out at @github.com/sidrah-labs
 
 <!--
 **hmuhammadazeem/hmuhammadazeem** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
